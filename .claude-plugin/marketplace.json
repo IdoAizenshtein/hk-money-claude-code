@@ -1,0 +1,17 @@
+{
+  "name": "hk-money-plugins",
+  "owner": {
+    "name": "HK Money",
+    "email": "info@hak.co.il"
+  },
+  "plugins": [
+    {
+      "name": "hk-money",
+      "source": "./plugins/hk-money",
+      "description": "View HK Money reports, metrics, calendar and assigned tasks with your existing HK website permissions."
+    }
+  ],
+  "metadata": {
+    "description": "Install the HK Money connector for Claude Code."
+  }
+}

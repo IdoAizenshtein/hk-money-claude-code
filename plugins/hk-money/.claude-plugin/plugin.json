@@ -1,0 +1,12 @@
+{
+  "name": "hk-money",
+  "version": "1.0.0",
+  "description": "View HK Money reports, metrics, calendar and assigned tasks with your existing HK website permissions.",
+  "author": {
+    "name": "HK Money",
+    "email": "info@hak.co.il"
+  },
+  "homepage": "https://admin.hak.co.il/ai-connections/help",
+  "privacyPolicyUrl": "https://admin.hak.co.il/ai-connections/privacy",
+  "icon": "./.claude-plugin/icon.png"
+}
